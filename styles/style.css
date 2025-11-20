@@ -296,7 +296,11 @@ font-size: 18px;
         transform: rotate(180deg) scale(0.9);
        transition: 0.2s;
     }
+    .mobile-menu .list-container .list a:hover{
+        color: var(--main-color);
+    }
     .mobile-menu .list-container .list a{
+        transition: 0.3s;
         text-decoration: none;
         color: var(--dark-color);
         text-transform: uppercase;
